@@ -1,0 +1,290 @@
+{
+  "groups": [
+    {
+      "title": {
+        "en": "First mantras",
+        "gu": "પહેલા મંત્રો",
+        "hi": "सबसे पहले मंत्र"
+      },
+      "mantras": [
+        {
+          "text": {
+            "en": "Om",
+            "gu": "ૐ",
+            "hi": "ॐ"
+          },
+          "meaning": {
+            "en": "The first sound, sung slowly with one long breath.",
+            "gu": "પ્રથમ નાદ, એક લાંબા શ્વાસે ધીમેથી ગાવો.",
+            "hi": "पहला नाद, एक लंबी साँस में धीरे-धीरे गाएँ।"
+          }
+        },
+        {
+          "text": {
+            "en": "Raama raama",
+            "gu": "રામ રામ",
+            "hi": "राम राम"
+          },
+          "meaning": {
+            "en": "The name of Rama, also a friendly greeting.",
+            "gu": "રામનું નામ, જે પ્રેમભર્યું અભિવાદન પણ છે.",
+            "hi": "राम का नाम, जो प्यार भरा अभिवादन भी है।"
+          }
+        },
+        {
+          "text": {
+            "en": "Jaya shree raama",
+            "gu": "જય શ્રી રામ",
+            "hi": "जय श्री राम"
+          },
+          "meaning": {
+            "en": "Victory to Rama.",
+            "gu": "શ્રી રામનો જય હો.",
+            "hi": "श्री राम की जय हो।"
+          }
+        },
+        {
+          "text": {
+            "en": "Raadhe raadhe",
+            "gu": "રાધે રાધે",
+            "hi": "राधे राधे"
+          },
+          "meaning": {
+            "en": "The name of Radha, dear to Krishna.",
+            "gu": "કૃષ્ણનાં પ્રિય રાધાનું નામ.",
+            "hi": "कृष्ण की प्रिय राधा का नाम।"
+          }
+        },
+        {
+          "text": {
+            "en": "Hare krishna",
+            "gu": "હરે કૃષ્ણ",
+            "hi": "हरे कृष्ण"
+          },
+          "meaning": {
+            "en": "Calling Krishna with love.",
+            "gu": "પ્રેમથી કૃષ્ણને પોકાર.",
+            "hi": "प्रेम से कृष्ण को पुकारना।"
+          }
+        },
+        {
+          "text": {
+            "en": "Om namah shivaaya",
+            "gu": "ૐ નમઃ શિવાય",
+            "hi": "ॐ नमः शिवाय"
+          },
+          "meaning": {
+            "en": "I bow to Shiva.",
+            "gu": "શિવને નમન.",
+            "hi": "शिव को नमन।"
+          }
+        },
+        {
+          "text": {
+            "en": "Om gam ganapataye namah",
+            "gu": "ૐ ગં ગણપતયે નમઃ",
+            "hi": "ॐ गं गणपतये नमः"
+          },
+          "meaning": {
+            "en": "I bow to Ganesha, who clears the way.",
+            "gu": "વિઘ્નો દૂર કરનાર ગણેશને નમન.",
+            "hi": "विघ्न दूर करने वाले गणेश को नमन।"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Through the day",
+        "gu": "દિવસભર",
+        "hi": "दिन भर"
+      },
+      "mantras": [
+        {
+          "title": {
+            "en": "On waking, looking at the palms",
+            "gu": "સવારે ઊઠતાં, હથેળી જોઈને",
+            "hi": "सुबह उठते ही, हथेली देखकर"
+          },
+          "text": {
+            "en": "Karaagre vasate lakshmeeh karamadhye sarasvatee\nKaramoole tu govindah prabhaate karadarshanam",
+            "gu": "કરાગ્રે વસતે લક્ષ્મીઃ કરમધ્યે સરસ્વતી।\nકરમૂલે તુ ગોવિન્દઃ પ્રભાતે કરદર્શનમ્॥",
+            "hi": "कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती।\nकरमूले तु गोविन्दः प्रभाते करदर्शनम्॥"
+          },
+          "meaning": {
+            "en": "Lakshmi lives at the tips of the hands, Saraswati in the middle and Govinda at the base, so look at your palms in the morning.",
+            "gu": "હાથના આગળના ભાગમાં લક્ષ્મી, વચ્ચે સરસ્વતી અને મૂળમાં ગોવિંદ વસે છે, તેથી સવારે હથેળીનાં દર્શન કરો.",
+            "hi": "हाथ के आगे के भाग में लक्ष्मी, बीच में सरस्वती और मूल में गोविंद बसते हैं, इसलिए सुबह हथेली के दर्शन करें।"
+          }
+        },
+        {
+          "title": {
+            "en": "At bath time",
+            "gu": "સ્નાન સમયે",
+            "hi": "स्नान के समय"
+          },
+          "text": {
+            "en": "Gange cha yamune chaiva godaavari sarasvati\nNarmade sindhu kaaveri jale'smin sannidhim kuru",
+            "gu": "ગઙ્ગે ચ યમુને ચૈવ ગોદાવરિ સરસ્વતિ।\nનર્મદે સિન્ધુ કાવેરિ જલેઽસ્મિન્ સન્નિધિં કુરુ॥",
+            "hi": "गङ्गे च यमुने चैव गोदावरि सरस्वति।\nनर्मदे सिन्धु कावेरि जलेऽस्मिन् सन्निधिं कुरु॥"
+          },
+          "meaning": {
+            "en": "O Ganga, Yamuna, Godavari, Saraswati, Narmada, Sindhu and Kaveri, be present in this water.",
+            "gu": "હે ગંગા, યમુના, ગોદાવરી, સરસ્વતી, નર્મદા, સિંધુ અને કાવેરી, આ જળમાં પધારો.",
+            "hi": "हे गंगा, यमुना, गोदावरी, सरस्वती, नर्मदा, सिंधु और कावेरी, इस जल में पधारिए।"
+          }
+        },
+        {
+          "title": {
+            "en": "Before a meal",
+            "gu": "ભોજન પહેલાં",
+            "hi": "भोजन से पहले"
+          },
+          "text": {
+            "en": "Om saha naavavatu saha nau bhunaktu saha veeryam karavaavahai\nTejasvi naavadheetamastu maa vidvishaavahai\nOm shaantih shaantih shaantih",
+            "gu": "ૐ સહ નાવવતુ સહ નૌ ભુનક્તુ સહ વીર્યં કરવાવહૈ।\nતેજસ્વિ નાવધીતમસ્તુ મા વિદ્વિષાવહૈ॥\nૐ શાન્તિઃ શાન્તિઃ શાન્તિઃ॥",
+            "hi": "ॐ सह नाववतु सह नौ भुनक्तु सह वीर्यं करवावहै।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै॥\nॐ शान्तिः शान्तिः शान्तिः॥"
+          },
+          "meaning": {
+            "en": "May God protect and nourish us both, teacher and student. May we work together, may our learning shine and may we never dislike each other.",
+            "gu": "ઈશ્વર આપણા બંનેની, ગુરુ અને શિષ્યની, રક્ષા અને પાલન કરે. આપણે સાથે મહેનત કરીએ, આપણું ભણતર તેજસ્વી થાય અને આપણે એકબીજાનો દ્વેષ ન કરીએ.",
+            "hi": "ईश्वर हम दोनों, गुरु और शिष्य, की रक्षा और पालन करें। हम मिलकर परिश्रम करें, हमारी पढ़ाई तेजस्वी हो और हम आपस में द्वेष न करें।"
+          }
+        },
+        {
+          "title": {
+            "en": "Before studying",
+            "gu": "ભણતાં પહેલાં",
+            "hi": "पढ़ाई से पहले"
+          },
+          "text": {
+            "en": "Sarasvati namastubhyam varade kaamaroopini\nVidyaarambham karishyaami siddhirbhavatu me sadaa",
+            "gu": "સરસ્વતિ નમસ્તુભ્યં વરદે કામરૂપિણિ।\nવિદ્યારમ્ભં કરિષ્યામિ સિદ્ધિર્ભવતુ મે સદા॥",
+            "hi": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि।\nविद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा॥"
+          },
+          "meaning": {
+            "en": "I bow to you, Saraswati, giver of blessings. I am starting to learn; may I always succeed.",
+            "gu": "વરદાન આપનાર સરસ્વતી માતા, તમને નમન. હું ભણવાનું શરૂ કરું છું, મને સદા સફળતા મળે.",
+            "hi": "वर देने वाली सरस्वती माँ, आपको नमन। मैं पढ़ाई शुरू करता हूँ, मुझे सदा सफलता मिले।"
+          }
+        },
+        {
+          "title": {
+            "en": "When lighting the evening lamp",
+            "gu": "સાંજે દીવો કરતી વખતે",
+            "hi": "शाम को दीपक जलाते समय"
+          },
+          "text": {
+            "en": "Shubham karoti kalyaanam aarogyam dhanasampadaa\nShatrubuddhivinaashaaya deepajyotirnamo'stu te",
+            "gu": "શુભં કરોતિ કલ્યાણમ્ આરોગ્યં ધનસમ્પદા।\nશત્રુબુદ્ધિવિનાશાય દીપજ્યોતિર્નમોઽસ્તુ તે॥",
+            "hi": "शुभं करोति कल्याणम् आरोग्यं धनसम्पदा।\nशत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते॥"
+          },
+          "meaning": {
+            "en": "I bow to the light of the lamp, which brings goodness, health and plenty and clears away unkind thoughts.",
+            "gu": "શુભ, કલ્યાણ, આરોગ્ય અને સંપત્તિ આપનાર તથા ખરાબ વિચાર દૂર કરનાર દીપજ્યોતિને નમન.",
+            "hi": "शुभ, कल्याण, स्वास्थ्य और संपत्ति देने वाली तथा बुरे विचार मिटाने वाली दीपज्योति को नमन।"
+          }
+        },
+        {
+          "title": {
+            "en": "Before sleeping",
+            "gu": "સૂતાં પહેલાં",
+            "hi": "सोने से पहले"
+          },
+          "text": {
+            "en": "Raamam skandam hanoomantam vainateyam vrikodaram\nShayane yah smarennityam duhsvapnastasya nashyati",
+            "gu": "રામં સ્કન્દં હનૂમન્તં વૈનતેયં વૃકોદરમ્।\nશયને યઃ સ્મરેન્નિત્યં દુઃસ્વપ્નસ્તસ્ય નશ્યતિ॥",
+            "hi": "रामं स्कन्दं हनूमन्तं वैनतेयं वृकोदरम्।\nशयने यः स्मरेन्नित्यं दुःस्वप्नस्तस्य नश्यति॥"
+          },
+          "meaning": {
+            "en": "Bad dreams leave those who think of Rama, Kartikeya, Hanuman, Garuda and Bhima at bedtime.",
+            "gu": "જે સૂતી વખતે રામ, કાર્તિકેય, હનુમાન, ગરુડ અને ભીમને યાદ કરે છે તેનાં ખરાબ સપનાં દૂર થાય છે.",
+            "hi": "जो सोते समय राम, कार्तिकेय, हनुमान, गरुड़ और भीम को याद करता है, उसके बुरे सपने मिट जाते हैं।"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Thanks and good wishes",
+        "gu": "આભાર અને શુભેચ્છા",
+        "hi": "आभार और शुभकामना"
+      },
+      "mantras": [
+        {
+          "title": {
+            "en": "For the teacher",
+            "gu": "ગુરુ માટે",
+            "hi": "गुरु के लिए"
+          },
+          "text": {
+            "en": "Gururbrahmaa gururvishnurgururdevo maheshvarah\nGuruh saakshaat param brahma tasmai shreegurave namah",
+            "gu": "ગુરુર્બ્રહ્મા ગુરુર્વિષ્ણુર્ગુરુર્દેવો મહેશ્વરઃ।\nગુરુઃ સાક્ષાત્ પરં બ્રહ્મ તસ્મૈ શ્રીગુરવે નમઃ॥",
+            "hi": "गुरुर्ब्रह्मा गुरुर्विष्णुर्गुरुर्देवो महेश्वरः।\nगुरुः साक्षात् परं ब्रह्म तस्मै श्रीगुरवे नमः॥"
+          },
+          "meaning": {
+            "en": "The teacher is Brahma, Vishnu and Shiva, and the highest truth itself. I bow to that teacher.",
+            "gu": "ગુરુ જ બ્રહ્મા, વિષ્ણુ અને મહેશ છે, ગુરુ સાક્ષાત્ પરબ્રહ્મ છે. તે ગુરુને નમન.",
+            "hi": "गुरु ही ब्रह्मा, विष्णु और महेश हैं, गुरु साक्षात परब्रह्म हैं। उन गुरु को नमन।"
+          }
+        },
+        {
+          "title": {
+            "en": "For God, as mother and father",
+            "gu": "માતા-પિતા સ્વરૂપ ઈશ્વર માટે",
+            "hi": "माता-पिता स्वरूप ईश्वर के लिए"
+          },
+          "text": {
+            "en": "Tvameva maataa cha pitaa tvameva\nTvameva bandhushcha sakhaa tvameva\nTvameva vidyaa dravinam tvameva\nTvameva sarvam mama devadeva",
+            "gu": "ત્વમેવ માતા ચ પિતા ત્વમેવ\nત્વમેવ બન્ધુશ્ચ સખા ત્વમેવ।\nત્વમેવ વિદ્યા દ્રવિણં ત્વમેવ\nત્વમેવ સર્વં મમ દેવદેવ॥",
+            "hi": "त्वमेव माता च पिता त्वमेव\nत्वमेव बन्धुश्च सखा त्वमेव।\nत्वमेव विद्या द्रविणं त्वमेव\nत्वमेव सर्वं मम देवदेव॥"
+          },
+          "meaning": {
+            "en": "You are my mother and father, my family and friend, my knowledge and wealth. You are everything to me, God of gods.",
+            "gu": "તમે જ મારાં માતા અને પિતા, ભાઈ અને મિત્ર, વિદ્યા અને ધન છો. હે દેવોના દેવ, તમે જ મારું સર્વસ્વ છો.",
+            "hi": "आप ही मेरे माता और पिता, भाई और मित्र, विद्या और धन हैं। हे देवों के देव, आप ही मेरा सब कुछ हैं।"
+          }
+        },
+        {
+          "title": {
+            "en": "For the good of everyone",
+            "gu": "સૌના ભલા માટે",
+            "hi": "सबकी भलाई के लिए"
+          },
+          "text": {
+            "en": "Sarve bhavantu sukhinah sarve santu niraamayaah\nSarve bhadraani pashyantu maa kashchid duhkhabhaagbhavet",
+            "gu": "સર્વે ભવન્તુ સુખિનઃ સર્વે સન્તુ નિરામયાઃ।\nસર્વે ભદ્રાણિ પશ્યન્તુ મા કશ્ચિદ્ દુઃખભાગ્ભવેત્॥",
+            "hi": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः।\nसर्वे भद्राणि पश्यन्तु मा कश्चिद् दुःखभाग्भवेत्॥"
+          },
+          "meaning": {
+            "en": "May everyone be happy, may everyone be healthy, may everyone see good things and may no one suffer.",
+            "gu": "સૌ સુખી થાય, સૌ સ્વસ્થ રહે, સૌ સારું જુએ અને કોઈને દુઃખ ન મળે.",
+            "hi": "सब सुखी हों, सब स्वस्थ हों, सब अच्छा देखें और किसी को दुख न मिले।"
+          }
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "en": "Start with the shortest ones.",
+      "gu": "સૌથી નાના મંત્રથી શરૂ કરો.",
+      "hi": "सबसे छोटे मंत्र से शुरू करें।"
+    },
+    {
+      "en": "Sing together at the same time each day.",
+      "gu": "રોજ એક જ સમયે સાથે ગાઓ.",
+      "hi": "रोज़ एक ही समय पर साथ में गाएँ।"
+    },
+    {
+      "en": "For a baby, sing softly, like a lullaby.",
+      "gu": "શિશુ માટે હાલરડાની જેમ ધીમા અવાજે ગાઓ.",
+      "hi": "शिशु के लिए लोरी की तरह धीमी आवाज़ में गाएँ।"
+    },
+    {
+      "en": "Begin the next one when the first is remembered.",
+      "gu": "એક મંત્ર યાદ થાય પછી બીજો શરૂ કરો.",
+      "hi": "एक मंत्र याद हो जाए, तब अगला शुरू करें।"
+    }
+  ]
+}
